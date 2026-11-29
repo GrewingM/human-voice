@@ -5,6 +5,7 @@ version: 1.1.0
 metadata:
   openclaw:
     emoji: "✍️"
+    homepage: https://github.com/GrewingM/human-voice
 ---
 
 # Human voice

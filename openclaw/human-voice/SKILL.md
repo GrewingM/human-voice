@@ -1,7 +1,7 @@
 ---
 name: human-voice
 description: Draft or revise text the user sends as their own (emails, chat messages, posts, cover letters, bios, articles) in English, Italian or Spanish, or check whether text reads as AI. Returns drafts for approval and never sends them.
-version: 1.1.0
+version: 1.1.1
 metadata:
   openclaw:
     emoji: "✍️"
